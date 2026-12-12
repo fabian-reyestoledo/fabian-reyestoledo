@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**fabian-reyestoledo/fabian-reyestoledo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+   ### Hi there 👋 I'm Fabian Reyes Toledo
 
-Here are some ideas to get you started:
+   Cloud automation engineer in the making — I build infrastructure as code with
+   **Python, boto3, Terraform, AWS, and Azure**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+   🔭 **Currently:** EC2 security auditing & serverless cost automation
+   🌱 **Learning:** Multi-cloud IaC (Terraform on AWS + Azure)
+   💼 **Coursework repo:** [adv-scripting-cloud-fall26](https://github.com/fabian-reyestoledo/adv-scripting-cloud-fall26)
+
+   **Projects**
+   - 🛡️ [EC2 Security Audit](https://github.com/fabian-reyestoledo/adv-scripting-cloud-fall26/tree/week15) — auto-revokes SSH
+ open to the world
+   - ⚡ Lambda start/stop EC2 scheduler
+   - 🏗️ Terraform VPC + Azure VM modules
+
+   <!-- Fun stats badge: ![GitHub stats](https://github-readme-stats.vercel.app/api?username=fabian-reyestoledo&show_icons=true)
+ -->
