@@ -32,6 +32,12 @@ I'm an IT student at **Madison College** passionate about turning manual cloud o
 
 ## 📦 Featured Work
 
+**[aws-cloud-cost-calculator](https://github.com/fabian-reyestoledo/aws-cloud-cost-calculator)** — Python cost estimator driven by **live EC2 pricing from instances.vantage.sh**:
+
+- 💸 **Real prices, no guesswork** — on-demand, spot, reserved, and Savings Plans rates for 1,400+ instance types across all regions
+- 🗣️ **Conversational wizard** — describe your architecture in plain English; it asks the right questions and returns a cost recap
+- ✅ **CI + 26 unit tests** — GitHub Actions verifies the test suite on every push
+
 **[adv-scripting-cloud-fall26](https://github.com/fabian-reyestoledo/adv-scripting-cloud-fall26)** — a semester-long cloud automation portfolio with 15 weekly projects, including:
 
 - 🛡️ **EC2 Security Group Audit** — detects and auto-revokes SSH rules open to `0.0.0.0/0` on all instances
@@ -41,8 +47,8 @@ I'm an IT student at **Madison College** passionate about turning manual cloud o
 ## 🎯 Currently
 
 - **Building:** an end-to-end security audit pipeline for EC2 environments
+- **Automating:** GitHub Actions CI/CD on my Python projects
 - **Deepening:** multi-cloud infrastructure-as-code with Terraform modules
-- **Learning:** GitHub Actions and CI/CD automation
 
 ## 📊 GitHub Stats
 
